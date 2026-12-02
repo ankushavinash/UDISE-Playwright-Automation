@@ -1,0 +1,5 @@
+config.properties
+target/
+bin/
+*.class
+.DS_Store
